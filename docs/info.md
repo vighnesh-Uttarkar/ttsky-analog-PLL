@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Analog PLL targeted for 2.4GHz output, with a BGR circuit for the charge pump component.
+Analog PLL targeted for 2.4GHz output, with a BGR circuit for the charge pump component. 
 
 You can find my detailed design process here: https://jyblue1001.github.io/
 
